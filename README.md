@@ -2,6 +2,8 @@
 
 Landing page moderna e responsiva para a SoluSix - marketplace de suprimentos profissionais.
 
+✅ Teste de sincronização com GitHub - [data de hoje]
+
 ## 📱 Responsividade
 
 - **Mobile**: < 768px
