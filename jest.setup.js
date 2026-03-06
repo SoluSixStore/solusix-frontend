@@ -12,3 +12,10 @@ global.console = {
   warn: jest.fn(),
   error: jest.fn(),
 };
+
+// jest-dom custom matchers (for component tests using jsdom)
+try {
+  require("@testing-library/jest-dom");
+} catch (e) {
+  // not available in node-only test runs
+}
